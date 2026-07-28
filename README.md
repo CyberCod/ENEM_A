@@ -38,6 +38,10 @@ run_service.bat         REM background service + gateway push
 
 When running as a service, ENEM writes `ENEM_ACTIVE|<timestamp>|<emotion line>` to a state file. The gateway client reads this and forwards emotional context to connected AI agents.
 
-## Design spec
+## Model weights (not in repo)
+
+Download or place locally under `models/`:
+- `models/distilbert_emotion/pytorch_model.bin`
+- `models/voice_emotion/pytorch_model.bin`
 
 See `ENEM_A-spec.txt` for full system design, module requirements, and privacy model.
