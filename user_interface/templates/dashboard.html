@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ENEM Dashboard</title>
+</head>
+<body>
+    <h1>Your Emotional History</h1>
+    <ul>
+    {% for emotion in emotions %}
+        <li>{{ emotion['timestamp'] }}: {{ emotion['emotion_profile'] }}</li>
+    {% endfor %}
+    </ul>
+</body>
+</html>

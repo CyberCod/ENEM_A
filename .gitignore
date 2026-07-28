@@ -1,0 +1,27 @@
+# Runtime data
+enem_database.db
+captured_audio/
+tmp_dir/
+device_config.json
+
+# Model weights (too large for GitHub — download separately or use HuggingFace)
+models/**/*.bin
+models/**/*.safetensors
+models/google_speech_recognition_test.wav
+pretrained_models/
+wav2vec2_checkpoints/
+
+# Test artifacts
+test_camera.jpg
+test_microphone.wav
+enem_a.blend
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.cursor/
+.claude/
